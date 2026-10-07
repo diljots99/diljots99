@@ -1,6 +1,6 @@
 # Hi, I'm Diljot Singh 👋
 
-**Tech Lead at [CodeArrest Software](https://codearrest.com)** · Mohali, India · 7+ years building software
+**Tech Lead at [CodeArrest Software](https://codearrest.com)** · Mohali, India · 5+ years building software
 
 I'm a hands-on tech lead and problem solver. I lead a team of engineers and own the architecture, code review and delivery of client products, from first estimate to production.
 I've shipped 5–10 products across healthcare, SaaS/B2B and e-commerce, including scaling one from launch through significant growth.
