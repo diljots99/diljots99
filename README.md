@@ -21,9 +21,7 @@ I care about correctness: tests that catch the bugs arithmetic can't see, valida
 - **Web3:** Solidity · EVM smart contracts · wallet and dApp integration
 - **Mobile:** Android · Flutter
 
-### Recent open-source work
-<!-- Add the AI Consequence Clock issue/PR links here once they are public. -->
-- *Coming soon:* validation and evidence-integrity fixes for an open-source AI incident tracker.
+
 
 ### Why this profile looks quiet
 Most of my day-to-day work is in private client repositories, under accounts the clients manage, so it doesn't show up here. This profile is where my open-source contributions live.
